@@ -1,0 +1,18 @@
+openai
+llama-index-core
+arize-phoenix[evals,llama-index]
+gcsfs
+nest-asyncio
+openinference-instrumentation-llama-index>=2.0.0
+llama-index-llms-huggingface
+llama-index-embeddings-langchain
+llama-index-retrievers-bm25
+transformers
+sentence-transformers
+accelerate
+bitsandbytes
+langchain-community
+huggingface-hub
+requests
+# Для видеокарты nvidea 3060
+torch==2.7.1+cu118
